@@ -457,7 +457,7 @@ footer {
   .footer-content {
     flex-direction: row;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     gap: 12px;
   }
 
@@ -552,7 +552,7 @@ footer {
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: c;
     gap: 8px;
   }
 
