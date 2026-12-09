@@ -1,0 +1,541 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #080C18;
+  color: #EAF0FB;
+  font-family: 'Barlow', sans-serif;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+header {
+  background-color: #0D1326;
+  border-bottom: 1px solid #22304D;
+  min-height: 95px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #4DA3FF;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+nav a {
+  font-family: 'Barlow', sans-serif;
+  color: #EAF0FB;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+nav a:hover {
+  color: #4DA3FF;
+}
+.page-header {
+  padding: 52px 0 24px;
+}
+
+.page-header h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #EAF0FB;
+  margin-bottom: 12px;
+}
+
+.page-header p {
+  font-family: 'Barlow', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #9AA8C2;
+  max-width: 697px;
+}
+
+.console-group {
+  padding: 28px 0 20px;
+}
+
+.group-header {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #3FCF8E;
+  margin-bottom: 24px;
+}
+
+.group-header h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #EAF0FB;
+}
+
+.group-years {
+  font-family: 'Barlow', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #9AA8C2;
+}
+
+.games-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.game-detail-card {
+  background-color: #111A2E;
+  border-left: 3px solid #3FCF8E;
+  border-radius: 10px;
+  padding: 28px 32px;
+  min-height: 355px;
+  display: grid;
+  grid-template-columns: minmax(220px, 310px) 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.game-meta-col h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #EAF0FB;
+  margin-bottom: 4px;
+}
+
+.game-tagline {
+  font-family: 'Barlow', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #9AA8C2;
+  max-width: 195px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(154, 168, 194, 0.25);
+}
+
+.game-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.game-specs > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 195px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(154, 168, 194, 0.25);
+}
+
+.game-specs > div:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.game-specs dt {
+  font-family: 'Barlow', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #9AA8C2;
+}
+
+.game-specs dd {
+  font-family: 'Barlow', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  color: #EAF0FB;
+}
+
+.game-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-block h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #EAF0FB;
+  margin-bottom: 6px;
+}
+
+.info-block p {
+  font-family: 'Barlow', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #EAF0FB;
+}
+
+.game-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.btn-outline,
+.btn-primary {
+  width: 169px;
+  height: 48px;
+  border-radius: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Barlow', sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #9AA8C2;
+  color: #EAF0FB;
+}
+
+.btn-primary {
+  background-color: #4DA3FF;
+  border: 1px solid #4DA3FF;
+  color: #EAF0FB;
+}
+
+.btn-outline:hover,
+.btn-primary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+.tema-ps2 .group-header,
+.tema-ps2 .game-detail-card {
+  border-color: #38BDF8;
+}
+
+.tema-ps3 .group-header,
+.tema-ps3 .game-detail-card {
+  border-color: #FF5A5F;
+}
+
+.tema-ps4 .group-header,
+.tema-ps4 .game-detail-card {
+  border-color: #FF8AD8;
+}
+
+.tema-ps5 .group-header,
+.tema-ps5 .game-detail-card {
+  border-color: #7B8CFF;
+}
+
+.footer-spacer {
+  height: 46px;
+  border-bottom: 1px solid #22304D;
+}
+
+footer {
+  font-family: 'Barlow', sans-serif;
+  padding: 40px 0 36px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #9AA8C2;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+}
+
+.footer-links a {
+  color: #9AA8C2;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #4DA3FF;
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  header {
+    min-height: auto;
+    padding: 15px 0;
+  }
+
+  .navbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  nav ul {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: nowrap;
+  }
+
+  nav a {
+    white-space: nowrap;
+    font-size: 13px;
+  }
+
+  .page-header {
+    padding: 36px 0 20px;
+  }
+
+  .page-header h1,
+  .group-header h2 {
+    font-size: 36px;
+  }
+
+  .page-header p,
+  .group-years {
+    font-size: 16px;
+  }
+
+  .console-group {
+    padding: 22px 0 16px;
+  }
+
+  .group-header {
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+  }
+
+  .games-list {
+    gap: 18px;
+  }
+
+  .game-detail-card {
+    grid-template-columns: 185px minmax(0, 1fr);
+    gap: 24px;
+    padding: 20px 22px;
+    min-height: auto;
+  }
+
+  .game-meta-col h3 {
+    font-size: 24px;
+  }
+
+  .game-tagline,
+  .game-specs > div {
+    max-width: 100%;
+  }
+
+  .info-block h4 {
+    font-size: 20px;
+  }
+
+  .info-block p {
+    font-size: 14px;
+  }
+
+  .btn-outline,
+  .btn-primary {
+    width: 148px;
+    height: 42px;
+    font-size: 13.5px;
+  }
+
+  .footer-spacer {
+    height: 32px;
+  }
+
+  footer {
+    padding: 28px 0 24px;
+    font-size: 11px;
+  }
+
+  .footer-content {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .footer-links {
+    gap: 14px;
+    flex-shrink: 0;
+  }
+
+  .footer-links a {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 468px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .navbar {
+    gap: 8px;
+  }
+
+  nav ul {
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .page-header {
+    padding: 28px 0 16px;
+  }
+
+  .page-header h1,
+  .group-header h2 {
+    font-size: 30px;
+  }
+
+  .page-header p,
+  .group-years {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .console-group {
+    padding: 18px 0 14px;
+  }
+
+  .games-list {
+    gap: 14px;
+  }
+
+  .game-detail-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 18px 16px;
+    min-height: auto;
+  }
+
+  .game-meta-col h3 {
+    font-size: 22px;
+  }
+
+  .game-specs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 14px;
+  }
+
+  .game-specs > div {
+    max-width: 100%;
+    padding-bottom: 8px;
+  }
+
+  .game-specs > div:nth-last-child(-n+2) {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .info-block h4 {
+    font-size: 19px;
+  }
+
+  .info-block p {
+    font-size: 13.5px;
+    line-height: 1.45;
+  }
+
+  .game-actions {
+    gap: 10px;
+  }
+
+  .btn-outline,
+  .btn-primary {
+    flex: 1 1 0;
+    width: auto;
+    height: 40px;
+    font-size: 13px;
+  }
+
+  .footer-spacer {
+    height: 24px;
+  }
+
+  footer {
+    padding: 24px 0 20px;
+    font-size: 10px;
+  }
+
+  .footer-content {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer-links {
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .footer-links a {
+    white-space: nowrap;
+  }
+}
