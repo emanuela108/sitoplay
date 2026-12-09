@@ -276,7 +276,7 @@ nav a:hover {
 footer {
   font-family: 'Barlow', sans-serif;
   padding: 40px 0 36px;
-  font-size: 12px;
+  font-size: 10px;
   font-weight: 500;
   color: #9AA8C2;
 }
@@ -394,30 +394,23 @@ footer {
     font-size: 13.5px;
   }
 
-  .footer-spacer {
+     .footer-spacer {
     height: 32px;
   }
 
-  footer {
-    padding: 28px 0 24px;
-    font-size: 11px;
+ .barra {
+    min-width: 40px;
   }
 
   .footer-content {
     flex-direction: row;
-    flex-wrap: nowrap;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     gap: 12px;
   }
 
   .footer-links {
-    gap: 14px;
-    flex-shrink: 0;
-  }
-
-  .footer-links a {
-    white-space: nowrap;
+    gap: 16px;
   }
 }
 
@@ -512,13 +505,8 @@ footer {
     height: 40px;
     font-size: 13px;
   }
-
-  .footer-spacer {
-    height: 24px;
-  }
-
-  footer {
-    padding: 24px 0 20px;
+footer {
+    padding: 20px 0 24px;
     font-size: 10px;
   }
 
@@ -526,16 +514,12 @@ footer {
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: c;
     gap: 8px;
   }
 
   .footer-links {
     gap: 10px;
     flex-shrink: 0;
-  }
-
-  .footer-links a {
-    white-space: nowrap;
   }
 }
