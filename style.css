@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap');
+
 * {
   margin: 0;
   padding: 0;
@@ -25,7 +26,6 @@ header {
   display: flex;
   align-items: center;
 }
-
 
 .navbar {
   width: 100%;
@@ -177,6 +177,7 @@ nav a:hover {
   grid-template-columns: repeat(5, 215px);
   gap: 24px;
 }
+
 .card-link,
 .card-link:visited,
 .card-link:hover,
@@ -191,6 +192,10 @@ nav a:hover {
   background-color: #111A2E;
   border-radius: 12px;
   padding: 28px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #EAF0FB;
+  margin-bottom: 8px;
 }
 
 .console-card.ps1 { border: 3px solid #3FCF8E; }
@@ -198,7 +203,6 @@ nav a:hover {
 .console-card.ps3 { border: 3px solid #FF5A5F; }
 .console-card.ps4 { border: 3px solid #FF8AD8; }
 .console-card.ps5 { border: 3px solid #7B8CFF; }
-
 
 .console-card h3 {
   font-family: 'Barlow Condensed', sans-serif;
@@ -208,16 +212,9 @@ nav a:hover {
   margin-bottom: 6px;
 }
 
-.console-card {
-  font-size: 16px;
-  font-weight: 500;
-  color: #EAF0FB;
-  margin-bottom: 8px;
-}
-
 .console-card .desc {
-max-width: 180px;
-font-weight: 400;
+  max-width: 180px;
+  font-weight: 400;
   font-size: 13.2px;
   color: #9AA8C2;
 }
@@ -289,7 +286,7 @@ font-weight: 400;
 }
 
 footer {
-    font-family: 'Barlow', sans-serif;
+  font-family: 'Barlow', sans-serif;
   padding: 40px 0 36px;
   font-size: 12px;
   font-weight: 500;
@@ -305,6 +302,7 @@ footer {
 .footer-links {
   display: flex;
   gap: 36px;
+  list-style: none;
 }
 
 .footer-links a {
@@ -315,331 +313,344 @@ footer {
 .footer-links a:hover {
   color: #9AA8C2;
 }
+
 @media (max-width: 768px) {
-    .container {
-        padding: 0 16px;
-    }
+  .container {
+    padding: 0 16px;
+  }
 
-    header {
-        min-height: auto;
-        padding: 15px 0;
-    }
+  header {
+    min-height: auto;
+    padding: 15px 0;
+  }
 
-    .navbar {
-        flex-direction: row;
-        align-items: flex-end;
-        gap: 12px;
-    }
+  .navbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
 
-    nav ul {
-        flex-direction: row;
-        align-items: center;
-        gap: 14px;
-        padding: 0;
-        flex-wrap: nowrap;
-        overflow-x: auto;
-    }
+  .logo {
+    font-size: 24px;
+  }
 
-    nav ul a {
-        white-space: nowrap;
-    }
+  nav ul {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: nowrap;
+  }
 
-    .hero {
-        padding: 45px 0;
-    }
+  nav a {
+    white-space: nowrap;
+    font-size: 13px;
+  }
 
-    .hero-content {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        gap: 14px;
-    }
+  .hero {
+    padding: 45px 0;
+  }
 
-    .hero-text {
-        flex: 1;
-        min-width: 0;
-    }
+  .hero-content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
 
-    .hero-text h1 {
-        font-size: 42px;
-        line-height: 40px;
-        margin-bottom: 10px;
-    }
+  .hero-text {
+    flex: 1;
+    min-width: 0;
+  }
 
-    .hero-text p {
-        font-size: 14px;
-    }
+  .hero-text h1 {
+    font-size: 42px;
+    line-height: 40px;
+    margin-bottom: 10px;
+  }
 
-    .ps-symbols-grid {
-        grid-template-columns: repeat(2, 54px);
-        grid-template-rows: repeat(2, 54px);
-        gap: 6px;
-        flex-shrink: 0;
-    }
+  .hero-text p {
+    font-size: 14px;
+  }
 
-    .symbol-box svg {
-        width: 28px;
-        height: 28px;
-    }
+  .ps-symbols-grid {
+    grid-template-columns: repeat(2, 54px);
+    grid-template-rows: repeat(2, 54px);
+    gap: 6px;
+    flex-shrink: 0;
+  }
 
-    .evolution-section,
-    .stats-section {
-        padding: 45px 0;
-    }
+  .symbol-box svg {
+    width: 28px;
+    height: 28px;
+  }
 
-    .evolution-header h2,
-    .stats-text h2 {
-        font-size: 28px;
-    }
+  .evolution-section,
+  .stats-section {
+    padding: 45px 0;
+  }
 
-    .cards-grid {
-        display: grid;
-        grid-template-columns: repeat(5, 155px);
-        gap: 12px;
-        width: 100%;
-        overflow-x: auto;
-        padding-bottom: 8px;
-    }
-    .card-link {
-        display: block;
-        width: 155px;
-    }
-    
-    .console-card {
-       width: 155px;
-        min-width: 155px;
-        height: auto;
-        min-height: 155px;
-        padding: 16px 14px;
-    }
+  .evolution-header h2,
+  .stats-text h2 {
+    font-size: 28px;
+  }
 
-    .console-card h3 {
-        font-size: 36px;
-        line-height: 1;
-        margin-bottom: 6px;
-    }
-    .console-card .desc {
-        max-width: 100%;
-        font-size: 12px;
-    }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 155px);
+    gap: 12px;
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
 
-    .stats-wrapper {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        gap: 14px;
-    }
-.stats-text {
-        flex: 1;
-        min-width: 0;
-    }
+  .card-link {
+    display: block;
+    width: 155px;
+  }
 
-    .stats-text h2 {
-        font-size: 22px;
-        line-height: 1.1;
-        margin-bottom: 8px;
-    }
+  .console-card {
+    width: 155px;
+    min-width: 155px;
+    height: auto;
+    min-height: 155px;
+    padding: 16px 14px;
+  }
 
-    .stats-text p {
-        font-size: 12px;
-    }
+  .console-card h3 {
+    font-size: 36px;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
 
-    .stats-boxes {
-        flex-direction: row;
-        flex-wrap: nowrap;
-        width: auto;
-        gap: 10px;
-        flex-shrink: 0;
-    }
+  .console-card .desc {
+    max-width: 100%;
+    font-size: 12px;
+  }
 
-    .stat-box {
-        width: auto;
-        min-width: 96px;
-        padding: 12px 14px;
-    }
+  .stats-wrapper {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
 
-    .stat-number {
-        font-size: 24px;
-    }
+  .stats-text {
+    flex: 1;
+    min-width: 0;
+  }
 
-    .stat-label {
-        font-size: 11px;
-    }
-    
-    footer {
-        padding: 28px 0 24px;
-        font-size: 10px;
-    }
+  .stats-text h2 {
+    font-size: 22px;
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
 
-    .footer-content {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: flex-start;
-        gap: 12px;
-    }
+  .stats-text p {
+    font-size: 12px;
+  }
+
+  .stats-boxes {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: auto;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .stat-box {
+    width: auto;
+    min-width: 96px;
+    padding: 12px 14px;
+  }
+
+  .stat-number {
+    font-size: 24px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  footer {
+    padding: 28px 0 24px;
+    font-size: 10px;
+  }
+
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .footer-links {
+    gap: 16px;
+  }
 }
-@media (max-width: 480px) {
-    .container {
-        padding: 0 14px;
-    }
 
-    header {
-        min-height: auto;
-        padding: 12px 0;
-    }
+@media (max-width: 468px) {
+  .container {
+    padding: 0 12px;
+  }
 
-    .navbar {
-        flex-direction: row;
-        align-items: flex-end;
-        gap: 10px;
-    }
+  .logo {
+    font-size: 20px;
+  }
 
-    nav ul {
-        flex-direction: row;
-        align-items: center;
-        gap: 10px;
-        padding: 0;
-        flex-wrap: nowrap;
-        overflow-x: auto;
-    }
+  .navbar {
+    gap: 8px;
+  }
 
-    nav ul a {
-        white-space: nowrap;
-    }
+  nav ul {
+    gap: 8px;
+  }
 
-    .hero {
-        padding: 36px 0;
-    }
+  nav a {
+    font-size: 11px;
+  }
 
-    .hero-content {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-    }
+  .page-header {
+    padding: 28px 0 16px;
+  }
 
-    .hero-text {
-        flex: 1;
-        min-width: 0;
-    }
+  .hero {
+    padding: 36px 0;
+  }
 
-    .hero-text h1 {
-        font-size: 32px;
-        line-height: 32px;
-        margin-bottom: 8px;
-    }
+  .hero-content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
 
-    .hero-text p {
-        font-size: 12px;
-    }
+  .hero-text {
+    flex: 1;
+    min-width: 0;
+  }
 
-    .ps-symbols-grid {
-        grid-template-columns: repeat(2, 44px);
-        grid-template-rows: repeat(2, 44px);
-        gap: 5px;
-        flex-shrink: 0;
-    }
+  .hero-text h1 {
+    font-size: 32px;
+    line-height: 32px;
+    margin-bottom: 8px;
+  }
 
-    .symbol-box svg {
-        width: 22px;
-        height: 22px;
-    }
+  .hero-text p {
+    font-size: 12px;
+  }
 
-    .evolution-section,
-    .stats-section {
-        padding: 36px 0;
-    }
+  .ps-symbols-grid {
+    grid-template-columns: repeat(2, 44px);
+    grid-template-rows: repeat(2, 44px);
+    gap: 5px;
+    flex-shrink: 0;
+  }
 
-    .evolution-header h2 {
-        font-size: 24px;
-    }
+  .symbol-box svg {
+    width: 22px;
+    height: 22px;
+  }
 
-    .cards-grid {
-        display: grid;
-        grid-template-columns: repeat(5, 136px);
-        gap: 10px;
-        width: 100%;
-        overflow-x: auto;
-        padding-bottom: 8px;
-    }
+  .evolution-section,
+  .stats-section {
+    padding: 36px 0;
+  }
 
-    .card-link {
-        display: block;
-        width: 136px;
-    }
+  .evolution-header h2 {
+    font-size: 24px;
+  }
 
-    .console-card {
-        width: 136px;
-        min-width: 136px;
-        height: auto;
-        min-height: 140px;
-        padding: 14px 12px;
-    }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 136px);
+    gap: 10px;
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
 
-    .console-card h3 {
-        font-size: 30px;
-        line-height: 1;
-        margin-bottom: 6px;
-    }
+  .card-link {
+    display: block;
+    width: 136px;
+  }
 
-    .console-card .desc {
-        max-width: 100%;
-        font-size: 11px;
-    }
+  .console-card {
+    width: 136px;
+    min-width: 136px;
+    height: auto;
+    min-height: 140px;
+    padding: 14px 12px;
+  }
 
-    .stats-wrapper {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-    }
+  .console-card h3 {
+    font-size: 30px;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
 
-    .stats-text {
-        flex: 1;
-        min-width: 0;
-    }
+  .console-card .desc {
+    max-width: 100%;
+    font-size: 11px;
+  }
 
-    .stats-text h2 {
-        font-size: 18px;
-        line-height: 1.1;
-        margin-bottom: 6px;
-    }
+  .stats-wrapper {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
 
-    .stats-text p {
-        font-size: 11px;
-    }
+  .stats-text {
+    flex: 1;
+    min-width: 0;
+  }
 
-    .stats-boxes {
-        flex-direction: row;
-        flex-wrap: nowrap;
-        width: auto;
-        gap: 6px;
-        flex-shrink: 0;
-    }
+  .stats-text h2 {
+    font-size: 18px;
+    line-height: 1.1;
+    margin-bottom: 6px;
+  }
 
-    .stat-box {
-        width: auto;
-        min-width: 76px;
-        padding: 10px 10px;
-    }
+  .stats-text p {
+    font-size: 11px;
+  }
 
-    .stat-number {
-        font-size: 19px;
-    }
+  .stats-boxes {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: auto;
+    gap: 6px;
+    flex-shrink: 0;
+  }
 
-    .stat-label {
-        font-size: 10px;
-    }
+  .stat-box {
+    width: auto;
+    min-width: 76px;
+    padding: 10px 10px;
+  }
 
-    footer {
-        padding: 22px 0 18px;
-        font-size: 9px;
-    }
+  .stat-number {
+    font-size: 19px;
+  }
 
-    .footer-content {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        gap: 8px;
-    }
+  .stat-label {
+    font-size: 10px;
+  }
+
+  footer {
+    padding: 22px 0 18px;
+    font-size: 9px;
+  }
+
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .footer-links {
+    gap: 10px;
+  }
 }
